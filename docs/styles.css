@@ -187,6 +187,30 @@ h3 {
   padding: 24px;
 }
 
+.legal {
+  max-width: 920px;
+}
+
+.legal-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  margin-bottom: 34px;
+}
+
+.legal-grid article {
+  border-top: 1px solid var(--line);
+  padding-top: 16px;
+}
+
+.legal p {
+  color: var(--muted);
+}
+
+.legal a {
+  overflow-wrap: anywhere;
+}
+
 .grid p,
 .steps span {
   color: var(--muted);
@@ -255,7 +279,8 @@ h3 {
 
   .hero,
   .split,
-  .contact {
+  .contact,
+  .legal-grid {
     grid-template-columns: 1fr;
   }
 
